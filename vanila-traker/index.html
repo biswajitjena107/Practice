@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager & API Test</title>
+    <style>
+        .task-item { margin-bottom: 5px; list-style: none; }
+        section { border-bottom: 1px solid #ccc; padding: 20px; }
+    </style>
+</head>
+<body>
+
+    <section>
+        <h2>Local Tasks (script.js)</h2>
+
+        <form>
+            <input type="text" id="task-input" placeholder="Enter local task">
+            <button type="submit">Add Task</button>
+        </form>
+        <ul id="task-list"></ul>
+    </section>
+
+    <section>
+        <h2>API List 1 (async-test.js)</h2>
+        <ul id="todo-list"></ul>
+    </section>
+
+    <section>
+        <h2>API List 2 (app.js)</h2>
+        <ul id="taskList"></ul>
+    </section>
+<p id="loading" style="display: none; font-weight: bold; color: blue;">
+    ⏳ Loading tasks, please wait...
+</p>
+
+<ul id="taskList"></ul> <ul id="todo-list"></ul>
+    <script src="script.js"></script>
+    <script src="async-test.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

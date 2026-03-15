@@ -1,0 +1,61 @@
+/* index.css */
+
+/* 1. The Background: Usually a nice image or gradient to show through the glass */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e'); 
+  background-size: cover;      /* This ensures the image fills the whole screen */
+  background-position: center;
+  font-family: Arial, sans-serif;
+}
+
+/* 2. The Glass Container */
+.login-container {
+  background: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+  backdrop-filter: blur(15px);           /* The "frosted" effect */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Thin 'shimmer' edge */
+  border-radius: 20px;
+  padding: 40px;
+  width: 300px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); /* Soft shadow for depth */
+  text-align: center;
+  color: white;
+}
+
+/* 3. The Inputs */
+input {
+  width: 100%;
+  padding: 15px; /* Added height for better feel */
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2); /* Glassy input boxes */
+  color: white;
+  outline: none; /* Removes the default focus outline */
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* 4. The Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e3c72;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e0e0e0; /* Subtle change on hover */
+}
